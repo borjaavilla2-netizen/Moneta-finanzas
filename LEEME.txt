@@ -1,0 +1,25 @@
+MONETA v0.2 — MVP para probar desde iPhone
+
+Incluye:
+- Registro de ingresos y gastos por cuenta (Banco/Efectivo).
+- Saldos iniciales, balance total y resumen mensual.
+- Presupuesto diario orientativo que descuenta recibos pendientes, reserva de ahorro y colchón.
+- Presupuestos mensuales por categoría.
+- Objetivos de ahorro.
+- Lista de recibos pendientes.
+- Exportar/importar copias JSON.
+- Diseño adaptable y archivos PWA (manifest + service worker).
+
+LÍMITES IMPORTANTES:
+- Los datos quedan en localStorage del navegador/dispositivo. No hay sincronización automática en nube.
+- La exportación es una copia manual sin cifrado. Guárdala en un lugar privado; no incluyas credenciales bancarias.
+- No hay conexión bancaria, notificaciones financieras ni widget nativo de iOS.
+- El presupuesto diario es orientativo: comprueba que los saldos iniciales y movimientos sean correctos.
+
+PARA INSTALAR:
+1) Publica TODOS los archivos de esta carpeta en un alojamiento HTTPS.
+2) Abre la URL publicada en Safari en el iPhone.
+3) Compartir > Añadir a pantalla de inicio.
+4) Abre MONETA desde el icono.
+
+Para sincronización automática real y widget nativo se necesita configurar un backend/cuenta cloud y desarrollar/firmar una app iOS con el flujo de Apple. Esto no se activa con solo copiar los archivos.
